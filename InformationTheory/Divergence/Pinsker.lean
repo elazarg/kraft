@@ -514,7 +514,7 @@ theorem bretagnolle_huber
   have hsq_le : Real.exp (-(klFin p q) / 2) ^ 2 ≤ (∑ i, Real.sqrt (p i * q i)) ^ 2 :=
     pow_le_pow_left₀ hexp_nonneg hhell 2
   have hexp_sq : Real.exp (-(klFin p q) / 2) ^ 2 = Real.exp (-(klFin p q)) := by
-    rw [← Real.exp_nat_mul]
+    rw [← Real.exp_natCast_mul]
     congr 1
     push_cast
     ring
